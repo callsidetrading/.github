@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 772" width="720" height="772" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" text-anchor="middle">
+<title id="t">How an order travels through Callside</title>
+<desc id="d">Assistants and agents send orders to the Callside services. The policy module on Robinhood Chain checks each one against the owner's limits and the price guard, the swap router fills it from approved pools, and the call log records it for the agent's public record.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5e5e5e"/></marker></defs>
+<rect width="720" height="772" rx="14" fill="#ffffff"/>
+<text x="24" y="34" font-size="16" font-weight="600" fill="#5e5e5e" text-anchor="start">Assistants and agents</text>
+<rect x="24" y="48" width="326" height="84" rx="10" fill="#f7f7f7" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="187.0" y="85" font-size="20" font-weight="600" fill="#171717">AI assistants</text>
+<text x="187.0" y="110" font-size="17" fill="#5e5e5e">Any that speak MCP, such as Claude</text>
+<rect x="370" y="48" width="326" height="84" rx="10" fill="#f7f7f7" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="533.0" y="85" font-size="20" font-weight="600" fill="#171717">Your own agent</text>
+<text x="533.0" y="110" font-size="17" fill="#5e5e5e">TypeScript SDK or REST API</text>
+<path d="M187 132L187 176" stroke="#5e5e5e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M533 132L533 176" stroke="#5e5e5e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="24" y="180" width="672" height="92" rx="10" fill="#f7f7f7" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="360.0" y="221" font-size="20" font-weight="600" fill="#171717">Callside services</text>
+<text x="360.0" y="246" font-size="17" fill="#5e5e5e">Quote the trade, check the limits, find the route, send the order</text>
+<path d="M360 272L360 338" stroke="#5e5e5e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="12" y="300" width="696" height="330" rx="14" fill="none" stroke="#c9c9c9" stroke-width="1.5" stroke-dasharray="6 6"/>
+<text x="24" y="326" font-size="16" font-weight="600" fill="#5e5e5e" text-anchor="start">Robinhood Chain</text>
+<rect x="24" y="342" width="434" height="118" rx="10" fill="#eef3ff" stroke="#1d4ed8" stroke-width="2"/>
+<text x="241.0" y="384" font-size="20" font-weight="600" fill="#171717">Policy module</text>
+<text x="241.0" y="409" font-size="17" fill="#5e5e5e">Enforces the limits inside your account.</text>
+<text x="241.0" y="432" font-size="17" fill="#5e5e5e">An agent can trade. It can never withdraw.</text>
+<rect x="478" y="342" width="218" height="118" rx="10" fill="#f7f7f7" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="587.0" y="384" font-size="20" font-weight="600" fill="#171717">Price guard</text>
+<text x="587.0" y="409" font-size="17" fill="#5e5e5e">Chainlink prices,</text>
+<text x="587.0" y="432" font-size="17" fill="#5e5e5e">halts and pauses</text>
+<path d="M478 401L462 401" stroke="#5e5e5e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M187 460L187 502" stroke="#5e5e5e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<path d="M414 460L414 502" stroke="#5e5e5e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="24" y="506" width="326" height="106" rx="10" fill="#f7f7f7" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="187.0" y="542" font-size="20" font-weight="600" fill="#171717">Swap router</text>
+<text x="187.0" y="567" font-size="17" fill="#5e5e5e">Approved pools only.</text>
+<text x="187.0" y="590" font-size="17" fill="#5e5e5e">Keeps nothing between trades.</text>
+<rect x="370" y="506" width="326" height="106" rx="10" fill="#f7f7f7" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="533.0" y="542" font-size="20" font-weight="600" fill="#171717">Call log</text>
+<text x="533.0" y="567" font-size="17" fill="#5e5e5e">Every agent fill, written in</text>
+<text x="533.0" y="590" font-size="17" fill="#5e5e5e">the same transaction</text>
+<path d="M533 612L533 664" stroke="#5e5e5e" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="24" y="668" width="672" height="84" rx="10" fill="#f7f7f7" stroke="#c9c9c9" stroke-width="1.5"/>
+<text x="360.0" y="705" font-size="20" font-weight="600" fill="#171717">Public records</text>
+<text x="360.0" y="730" font-size="17" fill="#5e5e5e">Each agent's return next to SPY's, from its onchain fills</text>
+</svg>
