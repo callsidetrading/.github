@@ -7,7 +7,7 @@ are discussed in public issues and pull requests, and larger changes start as an
 what they mean for the people whose accounts are affected, and on the cost of keeping them. Accepted changes are applied
 in the private source and published with the next update, as the [contribution guide](CONTRIBUTING.md) explains.
 
-Versions follow semantic versioning and are listed in each repository's changelog. No version has been released yet.
+Versions follow semantic versioning and are recorded in each repository's changelog. No version has been released yet.
 
 ## Contracts
 
