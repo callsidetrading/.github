@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 772" width="720" height="772" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif" text-anchor="middle">
 <title id="t">How an order travels through Callside</title>
-<desc id="d">Assistants and agents send orders to the Callside services. The policy module on Robinhood Chain checks each one against the owner's limits and the price guard, the swap router fills it from approved pools, and the call log records it for the agent's public record.</desc>
+<desc id="d">Assistants and agents send orders to the Callside services. The policy module on Robinhood Chain checks each agent trade against the owner's limits and the price guard, the swap router fills it from approved pools, and the call log records it for the agent's public record.</desc>
 <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a6a6a6"/></marker></defs>
 <rect width="720" height="772" rx="14" fill="#111111"/>
 <text x="24" y="34" font-size="16" font-weight="600" fill="#a6a6a6" text-anchor="start">Assistants and agents</text>
