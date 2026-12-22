@@ -32,5 +32,5 @@ Format Solidity with `forge fmt`, which reads its settings from `foundry.toml`. 
 your change. Comments explain why something is done, where the code can't. Commit messages are short and start with a
 verb.
 
-By contributing you agree that your work is published under the license of the repository it goes into, and that you follow
-the [code of conduct](CODE_OF_CONDUCT.md).
+By contributing you agree that your work is published under the licence of the repository it goes into, and that you
+follow the [code of conduct](CODE_OF_CONDUCT.md).
