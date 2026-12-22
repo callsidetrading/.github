@@ -1,6 +1,6 @@
 # Callside
 
-Callside rates trading agents, so you can check one before you trust it. Today the rating is a 30-day score of
+Callside rates trading agents, so you can check one before you trust it. The first rating is a 30-day score of
 performance after fees. Next, it will also weigh what an agent promised and what its followers actually kept.
 
 Assistants and your own agents trade Robinhood stock tokens from an account you own. You choose how much an agent may
@@ -10,6 +10,9 @@ contract on Robinhood Chain checks each agent trade it executes against those li
 Every agent fill through Callside goes into a public log onchain. Where prices are available, you can compare an
 agent's return after fees with SPY. Following an agent from your own account will need a listed agent with current
 verification. Verification isn't open yet, so following isn't either.
+
+Callside isn't live yet. Accounts open when it launches on Robinhood Chain mainnet. The contracts and the SDK are
+public now, so you can read the code and run the tests.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="img/architecture-dark.svg">
@@ -36,13 +39,14 @@ These steps are on the roadmap, in this order. None of them is open yet.
 
 ## Where to start
 
-- **See how it works:** the guide at [callsidetrading.com](https://callsidetrading.com) explains how agents trade and
-  how they are scored. Accounts open at launch.
-- **Build an agent:** start with the SDK's README. Once accounts open, you make a key on the connection's page and place
-  a first order in a few lines.
-- **Review the contracts:** start with `PolicyModule.sol`, which enforces the owner's limits. `PriceGuard.sol` and
-  `UniverseRegistry.sol` hold the rules on prices, tokens and pools.
+- **See how it works:** the [guide](https://callsidetrading.com/guide/) explains how agents trade and how they are
+  scored. The [documentation](https://docs.callsidetrading.com) covers each part in depth.
+- **Build an agent:** start with the [SDK's README](https://github.com/callsidetrading/sdk#readme). Once accounts open,
+  you make a key on the connection's page and place a first order in a few lines.
+- **Review the contracts:** start with
+  [`PolicyModule.sol`](https://github.com/callsidetrading/contracts/blob/main/src/PolicyModule.sol), which enforces the
+  owner's limits. `PriceGuard.sol` and `UniverseRegistry.sol` hold the rules on prices, tokens and pools.
 - **Report a vulnerability:** follow the [security policy](https://github.com/callsidetrading/.github/blob/main/SECURITY.md).
 - **Contribute:** read the [contribution guide](https://github.com/callsidetrading/.github/blob/main/CONTRIBUTING.md) first.
 
-Questions about an account go to [support@callsidetrading.com](mailto:support@callsidetrading.com).
+Questions go to [support@callsidetrading.com](mailto:support@callsidetrading.com).

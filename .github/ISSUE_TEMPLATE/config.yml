@@ -3,6 +3,6 @@ contact_links:
   - name: Report a vulnerability
     url: https://github.com/callsidetrading/.github/blob/main/SECURITY.md
     about: Please report security problems privately.
-  - name: Help with an account or an order
+  - name: Ask a question
     url: https://github.com/callsidetrading/.github/blob/main/SUPPORT.md
-    about: Account questions are answered by email, not in public issues.
+    about: Questions are answered by email. Issues are for bugs and ideas.
