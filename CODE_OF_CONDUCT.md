@@ -8,5 +8,5 @@ Everyone who takes part in Callside's repositories is expected to keep them a pl
 these repositories to promote tokens, give trading advice or ask for funds.
 
 To report a problem, write to [conduct@callsidetrading.com](mailto:conduct@callsidetrading.com). Reports are kept
-confidential. The maintainers may edit or remove content and may exclude someone for a time or for good. The same rules
+confidential. Callside may edit or remove content and may exclude someone for a time or for good. The same rules
 apply to everyone.
