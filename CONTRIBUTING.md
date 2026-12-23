@@ -23,8 +23,9 @@ you in that commit's message.
 3. Add a test that fails without your change.
 4. Keep one subject per pull request, and describe what changes for the people who use it.
 
-The public repositories don't run automated checks, so run the tests yourself before you open a pull request. We run
-the full checks again when we apply the change.
+Run the tests locally before opening a pull request. The public checks cover the contracts' formatting, build size
+and local tests, and the SDK's build and tests. The optional fork tests depend on live chain data. We repeat the
+checks when we apply a change to the private source.
 
 ## Style
 
