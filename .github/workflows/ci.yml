@@ -1,0 +1,35 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check local links and images
+        shell: python
+        run: |
+          import re
+          from pathlib import Path
+          from urllib.parse import unquote, urlsplit
+
+          root = Path.cwd()
+          prefix = "https://github.com/callsidetrading/.github/blob/main/"
+          for page in root.rglob("*.md"):
+              for link in re.findall(r'(?:\]\(|src(?:set)?=")([^")]+)', page.read_text()):
+                  url = urlsplit(link.removeprefix(prefix))
+                  if url.scheme or url.netloc or not url.path:
+                      continue
+                  base = root if link.startswith(prefix) else page.parent
+                  target = (base / unquote(url.path)).resolve()
+                  if not target.is_relative_to(root) or not target.is_file():
+                      raise SystemExit(f"Broken link in {page.relative_to(root)} to {link}")
