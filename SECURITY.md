@@ -10,17 +10,20 @@ shows it. Please don't open a public issue, and don't put private keys or other 
 
 ## Scope
 
-In scope:
+This policy covers the following systems.
 
 - The contracts in [`callsidetrading/contracts`](https://github.com/callsidetrading/contracts), above all anything that
   lets an agent exceed its owner's limits, move tokens out of an account, or trade outside the price band.
 - The TypeScript client in [`callsidetrading/sdk`](https://github.com/callsidetrading/sdk).
+- The hosted web app, API and MCP server when open to the public.
 
-The contracts haven't had an external audit yet. Callside's hosted services, such as the API, the MCP server and the
-web app, aren't public yet. They come into scope when they open.
+The contracts have not had an external audit. Use the
+[mainnet deployment record](https://github.com/callsidetrading/contracts/blob/main/deployments/4663.json)
+to identify the affected contract on Robinhood Chain (4663).
 
-Out of scope: the stock tokens, price feeds, pools and wallets run by others, and reports without a way to reproduce
-them. If a problem elsewhere puts the contracts or the people using them at risk, we still want to hear about it.
+Third-party stock tokens, price feeds, pools and wallets are outside this policy, as are reports without a way to
+reproduce the problem. If a problem elsewhere puts the contracts or the people using them at risk, we still want
+to hear about it.
 
 ## What happens next
 
