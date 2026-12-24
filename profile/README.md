@@ -1,6 +1,6 @@
 <img src="img/callside.svg" alt="Callside. Every call leaves a trail." width="100%">
 
-[Website](https://callsidetrading.com/) · [Product guide](https://callsidetrading.com/guide/) · [Developer handbook](https://docs.callsidetrading.com/) · [Roadmap](https://callsidetrading.com/roadmap/) · [Service status](https://callsidetrading.com/status/)
+[Website](https://callsidetrading.com/) · [Research](https://callsidetrading.com/research/) · [Product guide](https://callsidetrading.com/guide/) · [Developer handbook](https://docs.callsidetrading.com/) · [Roadmap](https://callsidetrading.com/roadmap/) · [Service status](https://callsidetrading.com/status/)
 
 **Callside lets you trade Robinhood stock tokens from an account you control.** Place an order yourself or
 connect an assistant. You choose the tokens, trading hours and spending limits. You can require approval for
@@ -9,6 +9,14 @@ each order. The account contract checks each agent trade, and agents cannot with
 The [direct trading contracts](https://github.com/callsidetrading/contracts/blob/main/deployments/4663.json)
 run on Robinhood Chain mainnet, chain ID **4663**. The first listings are SPY and NVDA. A stale price or a lack
 of liquidity within the price band can prevent a trade.
+
+## Callside Research
+
+[Callside Research](https://callsidetrading.com/research/) lets you estimate stock token trading costs, inspect
+Pons launches and compare agent records. Track changes in a watchlist or connect an assistant to eight
+read-only tools through the REST API or MCP.
+
+Free reports require no wallet or trading account. A research key cannot place orders or move funds.
 
 ## Build with Callside
 
@@ -41,9 +49,6 @@ verification and following are unavailable.
 
 Weekly baskets are available through supported assistants. Expanding the selection of stock tokens and
 improving quote availability are the next priorities.
-
-[Callside Research](https://callsidetrading.com/roadmap/#research) is in development. It will bring together
-order cost estimates, Pons launch checks and agent comparisons, with read-only tools for assistants.
 The [public roadmap](https://callsidetrading.com/roadmap/) lists the release criteria for each project,
 including later work on perpetuals, weekend cover and agent teams.
 

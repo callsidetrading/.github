@@ -14,7 +14,7 @@
     </style>
   </defs>
   <rect width="830" height="776" fill="#171717"/>
-  <g fill="none" stroke="url(#topography)" stroke-width=".92" stroke-opacity=".35">
+  <g fill="none" stroke="url(#topography)" stroke-width=".72" stroke-opacity=".35">
     <path d="M190 675Q188 678 185 677 182 676 181 674 180 672 183 668 186 664 189 664 192 663 192 668 192 672 190 675ZM123 701Q125 700 123 699 120 698 119 699 117 700 119 701 120 702 123 701Z"/>
     <path d="M103 146Q106 144 105 142 104 139 98 138 92 136 89 132 85 128 83 127 80 126 74 127 68 128 65 130 62 132 63 135 64 137 76 138 88 139 94 144 100 148 103 146ZM33 162Q38 160 39 158 39 156 38 156 36 155 31 158 26 160 27 162 28 163 33 162ZM194 175Q200 176 202 174 204 172 202 170 200 168 198 167 196 166 192 167 187 168 187 170 186 172 187 173 188 174 194 175ZM23 195Q20 197 16 197 12 197 11 195 9 192 11 190 13 188 17 188 21 188 23 190 25 192 23 195ZM121 425Q126 424 127 422 127 420 125 418 123 416 118 414 112 412 106 412 100 412 96 414 92 416 104 421 116 425 121 425ZM190 685Q188 685 182 682 176 679 175 678 174 676 175 672 175 668 182 663 188 657 193 657 197 656 199 658 200 660 198 669 196 677 194 681 192 684 190 685ZM130 702Q128 705 122 706 116 707 113 704 109 700 113 696 116 692 120 692 124 691 128 695 132 698 130 702Z"/>
     <path d="M176 -8Q176 -8 174 -4 172 -1 170 0 168 1 165 1 162 0 161 -4L160 -8M108 149Q104 153 99 153 93 152 87 148 80 143 69 142 57 140 57 136 56 132 64 128 72 123 80 123 88 122 93 127 98 132 105 136 112 140 112 142 112 144 108 149ZM24 199Q20 201 14 201 8 200 4 190 -1 180 -1 176 -2 172 3 167 8 161 16 157 24 152 32 151 40 149 44 150 48 150 49 151 50 152 49 156 48 160 37 168 25 176 25 178 24 180 27 186 30 192 29 194 28 196 24 199ZM204 164Q204 164 201 162 197 160 193 161 188 161 185 165 181 168 181 170 180 172 182 175 184 177 194 179L204 180M204 255Q204 255 198 256 192 257 190 257 188 256 188 254 187 252 191 248 194 244 199 243L204 241M150 397Q144 401 138 402 132 402 131 401 129 400 135 394 140 388 148 385 156 381 158 383 159 384 158 389 156 393 150 397ZM129 430Q133 428 134 424 135 420 130 414 124 408 122 408 120 407 102 408 84 409 80 411 76 412 76 414 75 416 100 424 124 431 129 430ZM60 441Q56 445 52 446 48 446 47 445 45 444 46 440 47 436 52 435 56 433 60 435 64 436 60 441ZM-8 612Q-8 612 -5 616 -3 620 -3 624 -4 627 -6 630L-8 632M3 665Q5 664 6 662 7 660 6 658 5 656 1 656 -4 656 -5 658 -7 660 -3 663 0 666 3 665ZM204 661Q204 661 200 674 196 687 190 688 184 688 180 686 175 684 172 680 168 676 169 672 170 668 179 660 188 652 192 651 196 650 200 652L204 654M132 706Q128 708 124 709 120 710 115 709 109 708 107 704 104 700 105 698 105 696 109 693 112 689 118 686 124 683 127 684 130 684 134 690 137 696 137 698 137 700 136 702 135 704 132 706Z"/>
@@ -34,13 +34,13 @@
     <path d="M204 99Q204 99 203 106 202 112 199 113 196 114 193 113 189 112 188 108 186 104 187 98 188 92 192 89 196 85 198 86 200 86 202 89L204 91M89 334Q84 340 80 342 76 343 75 340 73 336 74 334 74 332 79 328 83 324 88 324 92 324 93 326 93 328 89 334ZM-8 447Q-8 447 -3 448 1 448 1 451 0 454 -4 457L-8 459M16 520Q12 524 9 524 5 524 6 522 6 520 11 517 16 514 18 515 19 516 16 520Z"/>
   </g>
   <path d="M183 112H800M183 393H800M183 518H800" fill="none" stroke="#454344"/>
-  <path d="M183 242H800M183 646H800" fill="none" stroke="#c89cf3" stroke-opacity=".65" stroke-dasharray="3 5"/>
-  <g fill="none" stroke="#c89cf3" stroke-width="2">
+  <path d="M183 242H800M183 646H800" fill="none" stroke-width=".85" stroke="#c89cf3" stroke-opacity=".65" stroke-dasharray="3 5"/>
+  <g fill="none" stroke="#c89cf3" stroke-width="1.7">
     <path d="M48 61L82 175L115 319L69 452L109 582L72 709M137 61L82 175" stroke-dasharray="6 6"/>
     <path d="M57.9 118.6 67.7 127.1 71.3 114.6M103.6 114.2 105.1 127.1 116.2 120.3M89.9 240.7 99.2 249.9 103.5 237.6M88.1 375.5 91.1 388.2 101.3 380.1M79.9 511.1 89.8 519.6 93.3 507M86.1 635.5 89.8 648 99.6 639.4" stroke-linejoin="round"/>
-    <path d="M103 175H164M132 319H164M86 452H164M126 582H164M89 709H164" stroke-opacity=".76" stroke-width="1"/>
+    <path d="M103 175H164M132 319H164M86 452H164M126 582H164M89 709H164" stroke-opacity=".76" stroke-width=".85"/>
   </g>
-  <g fill="#c89cf3" stroke="#171717" stroke-width="2">
+  <g fill="#c89cf3" stroke="#171717" stroke-width="1.7">
     <path d="M41 54h14v14H41zM130 54h14v14h-14zM75 168h14v14H75zM108 312h14v14h-14zM62 445h14v14H62zM102 575h14v14h-14zM65 702h14v14H65z"/>
   </g>
   <g class="name">
@@ -55,9 +55,9 @@
   <text class="name" x="183" y="152">Callside services</text>
   <text class="note" x="183" y="185">Callside gets a quote, checks your limits</text>
   <text class="note" x="183" y="212">and submits the order on the chosen route.</text>
-  <g transform="translate(735 172)" fill="none">
+  <g transform="translate(735 172)" fill="none" stroke-width=".8">
     <path d="M-50 13L0 33 50 13M-50 8L0 28 50 8M-50 3L0 23 50 3M-50 -2L0 18 50 -2" stroke="#a29ba8"/>
-    <path d="M-50 -9L0 -29 50 -9 0 11zM-36 -9L0 -23 36 -9 0 5zM-22 -9L0 -17 22 -9 0 -1z" stroke="#f8f4ea" stroke-width="1.2"/>
+    <path d="M-50 -9L0 -29 50 -9 0 11zM-36 -9L0 -23 36 -9 0 5zM-22 -9L0 -17 22 -9 0 -1z" stroke="#f8f4ea" stroke-width="1"/>
     <path d="M-4 -13h8v8h-8z" fill="#c89cf3"/>
   </g>
   <rect x="183" y="230" width="258" height="22" fill="#171717"/>
@@ -65,30 +65,30 @@
   <text class="name" x="183" y="296">Policy module</text>
   <text class="note" x="183" y="331">Enforces limits in your Safe account.</text>
   <text class="note" x="183" y="359"><tspan fill="#c89cf3">Agents cannot withdraw funds.</tspan></text>
-  <path d="M545 286H414m9 -6 -9 6 9 6" fill="none" stroke="#c89cf3" stroke-width="1.6"/>
+  <path d="M545 286H414m9 -6 -9 6 9 6" fill="none" stroke="#c89cf3" stroke-width="1.35"/>
   <text class="name" x="565" y="296">Price guard</text>
   <text class="note" x="565" y="331">Checks Chainlink prices,</text>
   <text class="note" x="565" y="359">halts and issuer pauses.</text>
   <text class="name" x="183" y="435">Swap router</text>
   <text class="note" x="183" y="470">Swaps through approved pools only.</text>
   <text class="note" x="183" y="496">Holds no funds between trades.</text>
-  <g transform="translate(735 452)" fill="none">
+  <g transform="translate(735 452)" fill="none" stroke-width=".8">
     <path d="M-50 0C-18 0 -16 -30 16 -30S37 -6 50 0M-50 0C-18 0 -16 -24 16 -24S37 -6 50 0M-50 0C-18 0 -16 -18 16 -18S37 -6 50 0M-50 0C-18 0 -16 -12 16 -12S37 -6 50 0M-50 0C-18 0 -16 -6 16 -6S37 -6 50 0M-50 0C-18 0 -16 30 16 30S37 6 50 0M-50 0C-18 0 -16 24 16 24S37 6 50 0M-50 0C-18 0 -16 18 16 18S37 6 50 0M-50 0C-18 0 -16 12 16 12S37 6 50 0M-50 0C-18 0 -16 6 16 6S37 6 50 0" stroke="#a29ba8"/>
-    <path d="M-50 0C-18 0 -16 -24 16 -24S37 -6 50 0" stroke="#c89cf3" stroke-width="2"/>
+    <path d="M-50 0C-18 0 -16 -24 16 -24S37 -6 50 0" stroke="#c89cf3" stroke-width="1.7"/>
     <path d="M-54 -4h8v8h-8zM46 -4h8v8h-8z" fill="#f8f4ea"/>
   </g>
   <text class="name" x="183" y="560">Call log</text>
   <text class="note" x="183" y="595">Records every agent fill in the same</text>
   <text class="note" x="183" y="621">transaction as the trade.</text>
-  <g transform="translate(735 582)" fill="none" stroke="#a29ba8">
+  <g transform="translate(735 582)" fill="none" stroke-width=".8" stroke="#a29ba8">
     <path d="M-49 -26H22M-49 -20H44M-49 -14H9M-49 -8H32M-49 10H20M-49 16H45M-49 22H30M-49 28H40"/>
-    <path d="M-49 1H49" stroke="#f8f4ea" stroke-width="1.7"/>
+    <path d="M-49 1H49" stroke="#f8f4ea" stroke-width="1.45"/>
     <path d="M14 -4h10V6H14z" fill="#c89cf3" stroke="none"/>
   </g>
   <text class="name" x="183" y="690">Public agent record</text>
   <text class="note" x="183" y="725">Compare net returns from logged fills</text>
   <text class="note" x="183" y="752">with SPY when prices are available.</text>
-  <g transform="translate(735 709)" stroke-width="1.4" fill="none">
+  <g transform="translate(735 709)" stroke-width="1.15" fill="none">
     <circle r="33" stroke="#a29ba8"/>
     <circle r="29" stroke="#a29ba8" stroke-dasharray="1 3.55"/>
     <circle r="20" stroke="#f8f4ea"/>
